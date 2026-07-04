@@ -1,0 +1,1542 @@
+[
+ {
+  "code": "C00.0",
+  "term": "External upper lip"
+ },
+ {
+  "code": "C00.1",
+  "term": "External lower lip"
+ },
+ {
+  "code": "C00.2",
+  "term": "External lip, unspecified"
+ },
+ {
+  "code": "C00.3",
+  "term": "Upper lip, inner aspect"
+ },
+ {
+  "code": "C00.4",
+  "term": "Lower lip, inner aspect"
+ },
+ {
+  "code": "C00.5",
+  "term": "Lip, unspecified, inner aspect"
+ },
+ {
+  "code": "C00.6",
+  "term": "Commissure of lip"
+ },
+ {
+  "code": "C00.8",
+  "term": "Overlapping lesion of lip"
+ },
+ {
+  "code": "C00.9",
+  "term": "Lip, unspecified"
+ },
+ {
+  "code": "C01.9",
+  "term": "Malignant neoplasm of base of tongue, NOS"
+ },
+ {
+  "code": "C02.0",
+  "term": "Dorsal surface of tongue"
+ },
+ {
+  "code": "C02.1",
+  "term": "Border of tongue"
+ },
+ {
+  "code": "C02.2",
+  "term": "Ventral surface of tongue"
+ },
+ {
+  "code": "C02.3",
+  "term": "Anterior two-thirds of tongue, part unspecified"
+ },
+ {
+  "code": "C02.4",
+  "term": "Lingual tonsil"
+ },
+ {
+  "code": "C02.8",
+  "term": "Overlapping lesion of tongue"
+ },
+ {
+  "code": "C02.9",
+  "term": "Tongue, unspecified"
+ },
+ {
+  "code": "C03.0",
+  "term": "Upper gum"
+ },
+ {
+  "code": "C03.1",
+  "term": "Lower gum"
+ },
+ {
+  "code": "C03.9",
+  "term": "Gum, unspecified"
+ },
+ {
+  "code": "C04.0",
+  "term": "Anterior floor of mouth"
+ },
+ {
+  "code": "C04.1",
+  "term": "Lateral floor of mouth"
+ },
+ {
+  "code": "C04.8",
+  "term": "Overlapping lesion of floor of mouth"
+ },
+ {
+  "code": "C04.9",
+  "term": "Floor of mouth, unspecified"
+ },
+ {
+  "code": "C05.0",
+  "term": "Hard palate"
+ },
+ {
+  "code": "C05.1",
+  "term": "Soft palate"
+ },
+ {
+  "code": "C05.2",
+  "term": "Uvula"
+ },
+ {
+  "code": "C05.8",
+  "term": "Overlapping lesion of palate"
+ },
+ {
+  "code": "C05.9",
+  "term": "Palate, unspecified"
+ },
+ {
+  "code": "C06.0",
+  "term": "Cheek mucosa"
+ },
+ {
+  "code": "C06.1",
+  "term": "Vestibule of mouth"
+ },
+ {
+  "code": "C06.2",
+  "term": "Retromolar area"
+ },
+ {
+  "code": "C06.8",
+  "term": "Overlapping lesion of other and unspecified parts of mouth"
+ },
+ {
+  "code": "C06.9",
+  "term": "Mouth, unspecified"
+ },
+ {
+  "code": "C07.9",
+  "term": "Malignant neoplasm of parotid gland, NOS"
+ },
+ {
+  "code": "C08.0",
+  "term": "Submandibular gland"
+ },
+ {
+  "code": "C08.1",
+  "term": "Sublingual gland"
+ },
+ {
+  "code": "C08.8",
+  "term": "Overlapping lesion of major salivary glands"
+ },
+ {
+  "code": "C08.9",
+  "term": "Major salivary gland, unspecified"
+ },
+ {
+  "code": "C09.0",
+  "term": "Tonsillar fossa"
+ },
+ {
+  "code": "C09.1",
+  "term": "Tonsillar pillar (anterior)(posterior)"
+ },
+ {
+  "code": "C09.8",
+  "term": "Overlapping lesion of tonsil"
+ },
+ {
+  "code": "C09.9",
+  "term": "Tonsil, unspecified"
+ },
+ {
+  "code": "C10.0",
+  "term": "Vallecula"
+ },
+ {
+  "code": "C10.1",
+  "term": "Anterior surface of epiglottis"
+ },
+ {
+  "code": "C10.2",
+  "term": "Lateral wall of oropharynx"
+ },
+ {
+  "code": "C10.3",
+  "term": "Posterior wall of oropharynx"
+ },
+ {
+  "code": "C10.4",
+  "term": "Branchial cleft"
+ },
+ {
+  "code": "C10.8",
+  "term": "Overlapping lesion of oropharynx"
+ },
+ {
+  "code": "C10.9",
+  "term": "Oropharynx, unspecified"
+ },
+ {
+  "code": "C11.0",
+  "term": "Superior wall of nasopharynx"
+ },
+ {
+  "code": "C11.1",
+  "term": "Posterior wall of nasopharynx"
+ },
+ {
+  "code": "C11.2",
+  "term": "Lateral wall of nasopharynx"
+ },
+ {
+  "code": "C11.3",
+  "term": "Anterior wall of nasopharynx"
+ },
+ {
+  "code": "C11.8",
+  "term": "Overlapping lesion of nasopharynx"
+ },
+ {
+  "code": "C11.9",
+  "term": "Nasopharynx"
+ },
+ {
+  "code": "C12.9",
+  "term": "Malignant neoplasm of piriform sinus, NOS"
+ },
+ {
+  "code": "C13.0",
+  "term": "Postcricoid region"
+ },
+ {
+  "code": "C13.1",
+  "term": "Aryepiglottic fold, hypopharyngeal aspect"
+ },
+ {
+  "code": "C13.2",
+  "term": "Posterior wall of hypopharynx"
+ },
+ {
+  "code": "C13.8",
+  "term": "Overlapping lesion of hypopharynx"
+ },
+ {
+  "code": "C13.9",
+  "term": "Hypopharynx, unspecified"
+ },
+ {
+  "code": "C14.0",
+  "term": "Pharynx, unspecified"
+ },
+ {
+  "code": "C14.2",
+  "term": "Waldeyer ring"
+ },
+ {
+  "code": "C14.8",
+  "term": "Overlapping lesion of lip, oral cavity and pharynx"
+ },
+ {
+  "code": "C14.9",
+  "term": "Malignant neoplasm of other and ill-defined sites in the lip, oral cavity and pharynx, NOS"
+ },
+ {
+  "code": "C15.0",
+  "term": "Cervical part of oesophagus"
+ },
+ {
+  "code": "C15.1",
+  "term": "Thoracic part of oesophagus"
+ },
+ {
+  "code": "C15.2",
+  "term": "Abdominal part of oesophagus"
+ },
+ {
+  "code": "C15.3",
+  "term": "Upper third of oesophagus"
+ },
+ {
+  "code": "C15.4",
+  "term": "Middle third of oesophagus"
+ },
+ {
+  "code": "C15.5",
+  "term": "Lower third of oesophagus"
+ },
+ {
+  "code": "C15.8",
+  "term": "Overlapping lesion of oesophagus"
+ },
+ {
+  "code": "C15.9",
+  "term": "Oesophagus, unspecified"
+ },
+ {
+  "code": "C16.0",
+  "term": "Cardia"
+ },
+ {
+  "code": "C16.1",
+  "term": "Fundus of stomach"
+ },
+ {
+  "code": "C16.2",
+  "term": "Body of stomach"
+ },
+ {
+  "code": "C16.3",
+  "term": "Pyloric antrum"
+ },
+ {
+  "code": "C16.4",
+  "term": "Pylorus"
+ },
+ {
+  "code": "C16.5",
+  "term": "Lesser curvature of stomach, unspecified"
+ },
+ {
+  "code": "C16.6",
+  "term": "Greater curvature of stomach, unspecified"
+ },
+ {
+  "code": "C16.8",
+  "term": "Overlapping lesion of stomach"
+ },
+ {
+  "code": "C16.9",
+  "term": "Stomach, NOS"
+ },
+ {
+  "code": "C17.0",
+  "term": "Duodenum"
+ },
+ {
+  "code": "C17.1",
+  "term": "Jejunum"
+ },
+ {
+  "code": "C17.2",
+  "term": "Ileum"
+ },
+ {
+  "code": "C17.3",
+  "term": "Meckel diverticulum"
+ },
+ {
+  "code": "C17.8",
+  "term": "Overlapping lesion of small intestine"
+ },
+ {
+  "code": "C17.9",
+  "term": "Small intestine, unspecified"
+ },
+ {
+  "code": "C18.0",
+  "term": "Caecum"
+ },
+ {
+  "code": "C18.1",
+  "term": "Appendix"
+ },
+ {
+  "code": "C18.2",
+  "term": "Ascending colon"
+ },
+ {
+  "code": "C18.3",
+  "term": "Hepatic flexure"
+ },
+ {
+  "code": "C18.4",
+  "term": "Transverse colon"
+ },
+ {
+  "code": "C18.5",
+  "term": "Splenic flexure"
+ },
+ {
+  "code": "C18.6",
+  "term": "Descending colon"
+ },
+ {
+  "code": "C18.7",
+  "term": "Sigmoid colon"
+ },
+ {
+  "code": "C18.8",
+  "term": "Overlapping lesion of colon"
+ },
+ {
+  "code": "C18.9",
+  "term": "Colon, NOS"
+ },
+ {
+  "code": "C19.9",
+  "term": "Malignant neoplasm of rectosigmoid junction, NOS"
+ },
+ {
+  "code": "C20.9",
+  "term": "Rectum, NOS"
+ },
+ {
+  "code": "C21.0",
+  "term": "Anus, unspecified"
+ },
+ {
+  "code": "C21.1",
+  "term": "Anal canal"
+ },
+ {
+  "code": "C21.2",
+  "term": "Cloacogenic zone"
+ },
+ {
+  "code": "C21.8",
+  "term": "Overlapping lesion of rectum, anus and anal canal"
+ },
+ {
+  "code": "C21.9",
+  "term": "Malignant neoplasm of anus and anal canal, NOS"
+ },
+ {
+  "code": "C22.0",
+  "term": "Liver"
+ },
+ {
+  "code": "C22.1",
+  "term": "Intrahepatic bile duct"
+ },
+ {
+  "code": "C22.2",
+  "term": "Hepatoblastoma"
+ },
+ {
+  "code": "C22.3",
+  "term": "Angiosarcoma of liver"
+ },
+ {
+  "code": "C22.4",
+  "term": "Other sarcomas of liver"
+ },
+ {
+  "code": "C22.7",
+  "term": "Other specified carcinomas of liver"
+ },
+ {
+  "code": "C22.9",
+  "term": "Liver, unspecified"
+ },
+ {
+  "code": "C23.9",
+  "term": "Malignant neoplasm of gallbladder, NOS"
+ },
+ {
+  "code": "C24.0",
+  "term": "Extrahepatic bile duct"
+ },
+ {
+  "code": "C24.1",
+  "term": "Ampulla of Vater"
+ },
+ {
+  "code": "C24.8",
+  "term": "Overlapping lesion of biliary tract"
+ },
+ {
+  "code": "C24.9",
+  "term": "Biliary tract, unspecified"
+ },
+ {
+  "code": "C25.0",
+  "term": "Head of pancreas"
+ },
+ {
+  "code": "C25.1",
+  "term": "Body of pancreas"
+ },
+ {
+  "code": "C25.2",
+  "term": "Tail of pancreas"
+ },
+ {
+  "code": "C25.3",
+  "term": "Pancreatic duct"
+ },
+ {
+  "code": "C25.4",
+  "term": "Endocrine pancreas"
+ },
+ {
+  "code": "C25.7",
+  "term": "Other parts of pancreas"
+ },
+ {
+  "code": "C25.8",
+  "term": "Overlapping lesion of pancreas"
+ },
+ {
+  "code": "C25.9",
+  "term": "Pancreas, NOS"
+ },
+ {
+  "code": "C26.0",
+  "term": "Intestinal tract, part unspecified"
+ },
+ {
+  "code": "C26.1",
+  "term": "Spleen"
+ },
+ {
+  "code": "C26.8",
+  "term": "Overlapping lesion of digestive system"
+ },
+ {
+  "code": "C26.9",
+  "term": "Ill-defined sites within the digestive system"
+ },
+ {
+  "code": "C30.0",
+  "term": "Nasal cavity"
+ },
+ {
+  "code": "C30.1",
+  "term": "Middle ear"
+ },
+ {
+  "code": "C30.9",
+  "term": "Malignant neoplasm of nasal cavity and middle ear, NOS"
+ },
+ {
+  "code": "C31.0",
+  "term": "Maxillary sinus"
+ },
+ {
+  "code": "C31.1",
+  "term": "Ethmoidal sinus"
+ },
+ {
+  "code": "C31.2",
+  "term": "Frontal sinus"
+ },
+ {
+  "code": "C31.3",
+  "term": "Sphenoidal sinus"
+ },
+ {
+  "code": "C31.8",
+  "term": "Overlapping lesion of accessory sinuses"
+ },
+ {
+  "code": "C31.9",
+  "term": "Accessory sinus, unspecified"
+ },
+ {
+  "code": "C32.0",
+  "term": "Glottis"
+ },
+ {
+  "code": "C32.1",
+  "term": "Supraglottis"
+ },
+ {
+  "code": "C32.2",
+  "term": "Subglottis"
+ },
+ {
+  "code": "C32.3",
+  "term": "Laryngeal cartilage"
+ },
+ {
+  "code": "C32.8",
+  "term": "Overlapping lesion of larynx"
+ },
+ {
+  "code": "C32.9",
+  "term": "Larynx, unspecified"
+ },
+ {
+  "code": "C33.9",
+  "term": "Malignant neoplasm of trachea, NOS"
+ },
+ {
+  "code": "C34.0",
+  "term": "Main bronchus"
+ },
+ {
+  "code": "C34.1",
+  "term": "Upper lobe, bronchus or lung"
+ },
+ {
+  "code": "C34.2",
+  "term": "Middle lobe, bronchus or lung"
+ },
+ {
+  "code": "C34.3",
+  "term": "Lower lobe, bronchus or lung"
+ },
+ {
+  "code": "C34.8",
+  "term": "Overlapping lesion of bronchus and lung"
+ },
+ {
+  "code": "C34.9",
+  "term": "Lung, NOS"
+ },
+ {
+  "code": "C37.9",
+  "term": "Malignant neoplasm of thymus, NOS"
+ },
+ {
+  "code": "C38.0",
+  "term": "Heart"
+ },
+ {
+  "code": "C38.1",
+  "term": "Anterior mediastinum"
+ },
+ {
+  "code": "C38.2",
+  "term": "Posterior mediastinum"
+ },
+ {
+  "code": "C38.3",
+  "term": "Mediastinum, part unspecified"
+ },
+ {
+  "code": "C38.4",
+  "term": "Pleura"
+ },
+ {
+  "code": "C38.8",
+  "term": "Overlapping lesion of heart, mediastinum and pleura"
+ },
+ {
+  "code": "C38.9",
+  "term": "Malignant neoplasm of heart, mediastinum and pleura, NOS"
+ },
+ {
+  "code": "C39.0",
+  "term": "Upper respiratory tract, part unspecified"
+ },
+ {
+  "code": "C39.8",
+  "term": "Overlapping lesion of respiratory and intrathoracic organs"
+ },
+ {
+  "code": "C39.9",
+  "term": "Ill-defined sites within the respiratory system"
+ },
+ {
+  "code": "C40.0",
+  "term": "Scapula and long bones of upper limb"
+ },
+ {
+  "code": "C40.1",
+  "term": "Short bones of upper limb"
+ },
+ {
+  "code": "C40.2",
+  "term": "Long bones of lower limb"
+ },
+ {
+  "code": "C40.3",
+  "term": "Short bones of lower limb"
+ },
+ {
+  "code": "C40.8",
+  "term": "Overlapping lesion of bone and articular cartilage of limbs"
+ },
+ {
+  "code": "C40.9",
+  "term": "Bone and articular cartilage of limb, unspecified"
+ },
+ {
+  "code": "C41.0",
+  "term": "Bones of skull and face"
+ },
+ {
+  "code": "C41.1",
+  "term": "Mandible"
+ },
+ {
+  "code": "C41.2",
+  "term": "Vertebral column"
+ },
+ {
+  "code": "C41.3",
+  "term": "Ribs, sternum and clavicle"
+ },
+ {
+  "code": "C41.4",
+  "term": "Pelvic bones, sacrum and coccyx"
+ },
+ {
+  "code": "C41.8",
+  "term": "Overlapping lesion of bone and articular cartilage"
+ },
+ {
+  "code": "C41.9",
+  "term": "Bone and articular cartilage, unspecified"
+ },
+ {
+  "code": "C42.0",
+  "term": "Blood"
+ },
+ {
+  "code": "C42.1",
+  "term": "Bone marrow"
+ },
+ {
+  "code": "C42.2",
+  "term": "Spleen"
+ },
+ {
+  "code": "C42.3",
+  "term": "Reticuloendothelial system"
+ },
+ {
+  "code": "C42.4",
+  "term": "Hematopoietic system"
+ },
+ {
+  "code": "C43.0",
+  "term": "Malignant melanoma of lip"
+ },
+ {
+  "code": "C43.1",
+  "term": "Malignant melanoma of eyelid, including canthus"
+ },
+ {
+  "code": "C43.2",
+  "term": "Malignant melanoma of ear and external auricular canal"
+ },
+ {
+  "code": "C43.3",
+  "term": "Malignant melanoma of other and unspecified parts of face"
+ },
+ {
+  "code": "C43.4",
+  "term": "Malignant melanoma of scalp and neck"
+ },
+ {
+  "code": "C43.5",
+  "term": "Malignant melanoma of trunk"
+ },
+ {
+  "code": "C43.6",
+  "term": "Malignant melanoma of upper limb, including shoulder"
+ },
+ {
+  "code": "C43.7",
+  "term": "Malignant melanoma of lower limb, including hip"
+ },
+ {
+  "code": "C43.8",
+  "term": "Overlapping malignant melanoma of skin"
+ },
+ {
+  "code": "C43.9",
+  "term": "Malignant melanoma of skin, unspecified"
+ },
+ {
+  "code": "C44.0",
+  "term": "Skin of lip"
+ },
+ {
+  "code": "C44.1",
+  "term": "Skin of eyelid, including canthus"
+ },
+ {
+  "code": "C44.2",
+  "term": "Skin of ear and external auricular canal"
+ },
+ {
+  "code": "C44.3",
+  "term": "Skin of other and unspecified parts of face"
+ },
+ {
+  "code": "C44.4",
+  "term": "Skin of scalp and neck"
+ },
+ {
+  "code": "C44.5",
+  "term": "Skin of trunk"
+ },
+ {
+  "code": "C44.6",
+  "term": "Skin of upper limb, including shoulder"
+ },
+ {
+  "code": "C44.7",
+  "term": "Skin of lower limb, including hip"
+ },
+ {
+  "code": "C44.8",
+  "term": "Overlapping lesion of skin"
+ },
+ {
+  "code": "C44.9",
+  "term": "Malignant neoplasm of skin, unspecified"
+ },
+ {
+  "code": "C45.0",
+  "term": "Mesothelioma of pleura"
+ },
+ {
+  "code": "C45.1",
+  "term": "Mesothelioma of peritoneum"
+ },
+ {
+  "code": "C45.2",
+  "term": "Mesothelioma of pericardium"
+ },
+ {
+  "code": "C45.7",
+  "term": "Mesothelioma of other sites"
+ },
+ {
+  "code": "C45.9",
+  "term": "Mesothelioma, unspecified"
+ },
+ {
+  "code": "C46.0",
+  "term": "Kaposi sarcoma of skin"
+ },
+ {
+  "code": "C46.1",
+  "term": "Kaposi sarcoma of soft tissue"
+ },
+ {
+  "code": "C46.2",
+  "term": "Kaposi sarcoma of palate"
+ },
+ {
+  "code": "C46.3",
+  "term": "Kaposi sarcoma of lymph nodes"
+ },
+ {
+  "code": "C46.7",
+  "term": "Kaposi sarcoma of other sites"
+ },
+ {
+  "code": "C46.8",
+  "term": "Kaposi sarcoma of multiple organs"
+ },
+ {
+  "code": "C46.9",
+  "term": "Kaposi sarcoma, unspecified"
+ },
+ {
+  "code": "C47.0",
+  "term": "Peripheral nerves of head, face and neck"
+ },
+ {
+  "code": "C47.1",
+  "term": "Peripheral nerves of upper limb, including shoulder"
+ },
+ {
+  "code": "C47.2",
+  "term": "Peripheral nerves of lower limb, including hip"
+ },
+ {
+  "code": "C47.3",
+  "term": "Peripheral nerves of thorax"
+ },
+ {
+  "code": "C47.4",
+  "term": "Peripheral nerves of abdomen"
+ },
+ {
+  "code": "C47.5",
+  "term": "Peripheral nerves of pelvis"
+ },
+ {
+  "code": "C47.6",
+  "term": "Peripheral nerves of trunk, unspecified"
+ },
+ {
+  "code": "C47.8",
+  "term": "Overlapping lesion of peripheral nerves and autonomic nervous system"
+ },
+ {
+  "code": "C47.9",
+  "term": "Peripheral nerves and autonomic nervous system, unspecified"
+ },
+ {
+  "code": "C48.0",
+  "term": "Retroperitoneum"
+ },
+ {
+  "code": "C48.1",
+  "term": "Specified parts of peritoneum"
+ },
+ {
+  "code": "C48.2",
+  "term": "Peritoneum, unspecified"
+ },
+ {
+  "code": "C48.8",
+  "term": "Overlapping lesion of retroperitoneum and peritoneum"
+ },
+ {
+  "code": "C48.9",
+  "term": "Malignant neoplasm of retroperitoneum and peritoneum, NOS"
+ },
+ {
+  "code": "C49.0",
+  "term": "Connective and soft tissue of head, face and neck"
+ },
+ {
+  "code": "C49.1",
+  "term": "Connective and soft tissue of upper limb, including shoulder"
+ },
+ {
+  "code": "C49.2",
+  "term": "Connective and soft tissue of lower limb, including hip"
+ },
+ {
+  "code": "C49.3",
+  "term": "Connective and soft tissue of thorax"
+ },
+ {
+  "code": "C49.4",
+  "term": "Connective and soft tissue of abdomen"
+ },
+ {
+  "code": "C49.5",
+  "term": "Connective and soft tissue of pelvis"
+ },
+ {
+  "code": "C49.6",
+  "term": "Connective and soft tissue of trunk, unspecified"
+ },
+ {
+  "code": "C49.8",
+  "term": "Overlapping lesion of connective and soft tissue"
+ },
+ {
+  "code": "C49.9",
+  "term": "Connective and soft tissue, unspecified"
+ },
+ {
+  "code": "C50.0",
+  "term": "Nipple and areola"
+ },
+ {
+  "code": "C50.1",
+  "term": "Central portion of breast"
+ },
+ {
+  "code": "C50.2",
+  "term": "Upper-inner quadrant of breast"
+ },
+ {
+  "code": "C50.3",
+  "term": "Lower-inner quadrant of breast"
+ },
+ {
+  "code": "C50.4",
+  "term": "Upper-outer quadrant of breast"
+ },
+ {
+  "code": "C50.5",
+  "term": "Lower-outer quadrant of breast"
+ },
+ {
+  "code": "C50.6",
+  "term": "Axillary tail of breast"
+ },
+ {
+  "code": "C50.8",
+  "term": "Overlapping lesion of breast"
+ },
+ {
+  "code": "C50.9",
+  "term": "Breast, NOS"
+ },
+ {
+  "code": "C51.0",
+  "term": "Labium majus"
+ },
+ {
+  "code": "C51.1",
+  "term": "Labium minus"
+ },
+ {
+  "code": "C51.2",
+  "term": "Clitoris"
+ },
+ {
+  "code": "C51.8",
+  "term": "Overlapping lesion of vulva"
+ },
+ {
+  "code": "C51.9",
+  "term": "Vulva, unspecified"
+ },
+ {
+  "code": "C52.9",
+  "term": "Malignant neoplasm of vagina, NOS"
+ },
+ {
+  "code": "C53.0",
+  "term": "Endocervix"
+ },
+ {
+  "code": "C53.1",
+  "term": "Exocervix"
+ },
+ {
+  "code": "C53.8",
+  "term": "Overlapping lesion of cervix uteri"
+ },
+ {
+  "code": "C53.9",
+  "term": "Cervix uteri"
+ },
+ {
+  "code": "C54.0",
+  "term": "Isthmus uteri"
+ },
+ {
+  "code": "C54.1",
+  "term": "Endometrium"
+ },
+ {
+  "code": "C54.2",
+  "term": "Myometrium"
+ },
+ {
+  "code": "C54.3",
+  "term": "Fundus uteri"
+ },
+ {
+  "code": "C54.8",
+  "term": "Overlapping lesion of corpus uteri"
+ },
+ {
+  "code": "C54.9",
+  "term": "Corpus uteri, unspecified"
+ },
+ {
+  "code": "C55.9",
+  "term": "Malignant neoplasm of uterus, part unspecified, NOS"
+ },
+ {
+  "code": "C56.9",
+  "term": "Ovary"
+ },
+ {
+  "code": "C57.0",
+  "term": "Fallopian tube"
+ },
+ {
+  "code": "C57.1",
+  "term": "Broad ligament"
+ },
+ {
+  "code": "C57.2",
+  "term": "Round ligament"
+ },
+ {
+  "code": "C57.3",
+  "term": "Parametrium"
+ },
+ {
+  "code": "C57.4",
+  "term": "Uterine adnexa, unspecified"
+ },
+ {
+  "code": "C57.7",
+  "term": "Other specified female genital organs"
+ },
+ {
+  "code": "C57.8",
+  "term": "Overlapping lesion of female genital organs"
+ },
+ {
+  "code": "C57.9",
+  "term": "Female genital organ, unspecified"
+ },
+ {
+  "code": "C58.9",
+  "term": "Malignant neoplasm of placenta, NOS"
+ },
+ {
+  "code": "C60.0",
+  "term": "Prepuce"
+ },
+ {
+  "code": "C60.1",
+  "term": "Glans penis"
+ },
+ {
+  "code": "C60.2",
+  "term": "Body of penis"
+ },
+ {
+  "code": "C60.8",
+  "term": "Overlapping lesion of penis"
+ },
+ {
+  "code": "C60.9",
+  "term": "Penis, unspecified"
+ },
+ {
+  "code": "C61.9",
+  "term": "Prostate gland"
+ },
+ {
+  "code": "C62.0",
+  "term": "Undescended testis"
+ },
+ {
+  "code": "C62.1",
+  "term": "Descended testis"
+ },
+ {
+  "code": "C62.9",
+  "term": "Testis, unspecified"
+ },
+ {
+  "code": "C63.0",
+  "term": "Epididymis"
+ },
+ {
+  "code": "C63.1",
+  "term": "Spermatic cord"
+ },
+ {
+  "code": "C63.2",
+  "term": "Scrotum"
+ },
+ {
+  "code": "C63.7",
+  "term": "Other specified male genital organs"
+ },
+ {
+  "code": "C63.8",
+  "term": "Overlapping lesion of male genital organs"
+ },
+ {
+  "code": "C63.9",
+  "term": "Male genital organ, unspecified"
+ },
+ {
+  "code": "C64.9",
+  "term": "Kidney, NOS"
+ },
+ {
+  "code": "C65.9",
+  "term": "Malignant neoplasm of renal pelvis, NOS"
+ },
+ {
+  "code": "C66.9",
+  "term": "Malignant neoplasm of ureter, NOS"
+ },
+ {
+  "code": "C67.0",
+  "term": "Trigone of bladder"
+ },
+ {
+  "code": "C67.1",
+  "term": "Dome of bladder"
+ },
+ {
+  "code": "C67.2",
+  "term": "Lateral wall of bladder"
+ },
+ {
+  "code": "C67.3",
+  "term": "Anterior wall of bladder"
+ },
+ {
+  "code": "C67.4",
+  "term": "Posterior wall of bladder"
+ },
+ {
+  "code": "C67.5",
+  "term": "Bladder neck"
+ },
+ {
+  "code": "C67.6",
+  "term": "Ureteric orifice"
+ },
+ {
+  "code": "C67.7",
+  "term": "Urachus"
+ },
+ {
+  "code": "C67.8",
+  "term": "Overlapping lesion of bladder"
+ },
+ {
+  "code": "C67.9",
+  "term": "Bladder, NOS"
+ },
+ {
+  "code": "C68.0",
+  "term": "Urethra"
+ },
+ {
+  "code": "C68.1",
+  "term": "Paraurethral gland"
+ },
+ {
+  "code": "C68.8",
+  "term": "Overlapping lesion of urinary organs"
+ },
+ {
+  "code": "C68.9",
+  "term": "Urinary organ, unspecified"
+ },
+ {
+  "code": "C69.0",
+  "term": "Conjunctiva"
+ },
+ {
+  "code": "C69.1",
+  "term": "Cornea"
+ },
+ {
+  "code": "C69.2",
+  "term": "Retina"
+ },
+ {
+  "code": "C69.3",
+  "term": "Choroid"
+ },
+ {
+  "code": "C69.4",
+  "term": "Ciliary body"
+ },
+ {
+  "code": "C69.5",
+  "term": "Lacrimal gland and duct"
+ },
+ {
+  "code": "C69.6",
+  "term": "Orbit"
+ },
+ {
+  "code": "C69.8",
+  "term": "Overlapping lesion of eye and adnexa"
+ },
+ {
+  "code": "C69.9",
+  "term": "Eye, unspecified"
+ },
+ {
+  "code": "C70.0",
+  "term": "Cerebral meninges"
+ },
+ {
+  "code": "C70.1",
+  "term": "Spinal meninges"
+ },
+ {
+  "code": "C70.9",
+  "term": "Meninges, unspecified"
+ },
+ {
+  "code": "C71.0",
+  "term": "Cerebrum, except lobes and ventricles"
+ },
+ {
+  "code": "C71.1",
+  "term": "Frontal lobe"
+ },
+ {
+  "code": "C71.2",
+  "term": "Temporal lobe"
+ },
+ {
+  "code": "C71.3",
+  "term": "Parietal lobe"
+ },
+ {
+  "code": "C71.4",
+  "term": "Occipital lobe"
+ },
+ {
+  "code": "C71.5",
+  "term": "Cerebral ventricle"
+ },
+ {
+  "code": "C71.6",
+  "term": "Cerebellum"
+ },
+ {
+  "code": "C71.7",
+  "term": "Brain stem"
+ },
+ {
+  "code": "C71.8",
+  "term": "Overlapping lesion of brain"
+ },
+ {
+  "code": "C71.9",
+  "term": "Brain, unspecified"
+ },
+ {
+  "code": "C72.0",
+  "term": "Spinal cord"
+ },
+ {
+  "code": "C72.1",
+  "term": "Cauda equina"
+ },
+ {
+  "code": "C72.2",
+  "term": "Olfactory nerve"
+ },
+ {
+  "code": "C72.3",
+  "term": "Optic nerve"
+ },
+ {
+  "code": "C72.4",
+  "term": "Acoustic nerve"
+ },
+ {
+  "code": "C72.5",
+  "term": "Other and unspecified cranial nerves"
+ },
+ {
+  "code": "C72.8",
+  "term": "Overlapping lesion of brain and other parts of central nervous system"
+ },
+ {
+  "code": "C72.9",
+  "term": "Central nervous system, unspecified"
+ },
+ {
+  "code": "C73.9",
+  "term": "Thyroid gland"
+ },
+ {
+  "code": "C74.0",
+  "term": "Cortex of adrenal gland"
+ },
+ {
+  "code": "C74.1",
+  "term": "Medulla of adrenal gland"
+ },
+ {
+  "code": "C74.9",
+  "term": "Adrenal gland, unspecified"
+ },
+ {
+  "code": "C75.0",
+  "term": "Parathyroid gland"
+ },
+ {
+  "code": "C75.1",
+  "term": "Pituitary gland"
+ },
+ {
+  "code": "C75.2",
+  "term": "Craniopharyngeal duct"
+ },
+ {
+  "code": "C75.3",
+  "term": "Pineal gland"
+ },
+ {
+  "code": "C75.4",
+  "term": "Carotid body"
+ },
+ {
+  "code": "C75.5",
+  "term": "Aortic body and other paraganglia"
+ },
+ {
+  "code": "C75.8",
+  "term": "Pluriglandular involvement, unspecified"
+ },
+ {
+  "code": "C75.9",
+  "term": "Endocrine gland, unspecified"
+ },
+ {
+  "code": "C76.0",
+  "term": "Malignant neoplasm of other and ill-defined sites: Head, face and neck"
+ },
+ {
+  "code": "C76.1",
+  "term": "Malignant neoplasm of other and ill-defined sites: Thorax"
+ },
+ {
+  "code": "C76.2",
+  "term": "Malignant neoplasm of other and ill-defined sites: Abdomen"
+ },
+ {
+  "code": "C76.3",
+  "term": "Malignant neoplasm of other and ill-defined sites: Pelvis"
+ },
+ {
+  "code": "C76.4",
+  "term": "Malignant neoplasm of other and ill-defined sites: Upper limb"
+ },
+ {
+  "code": "C76.5",
+  "term": "Malignant neoplasm of other and ill-defined sites: Lower limb"
+ },
+ {
+  "code": "C76.7",
+  "term": "Malignant neoplasm of other and ill-defined sites: Other ill-defined sites"
+ },
+ {
+  "code": "C76.8",
+  "term": "Malignant neoplasm of other and ill-defined sites: Overlapping lesion of other and ill-defined sites"
+ },
+ {
+  "code": "C76.9",
+  "term": "Malignant neoplasm of other and ill-defined sites, NOS"
+ },
+ {
+  "code": "C77.0",
+  "term": "Secondary and unspecified malignant neoplasm: Lymph nodes of head, face and neck"
+ },
+ {
+  "code": "C77.1",
+  "term": "Secondary and unspecified malignant neoplasm: Intrathoracic lymph nodes"
+ },
+ {
+  "code": "C77.2",
+  "term": "Secondary and unspecified malignant neoplasm: Intra-abdominal lymph nodes"
+ },
+ {
+  "code": "C77.3",
+  "term": "Secondary and unspecified malignant neoplasm: Axillary and upper limb lymph nodes"
+ },
+ {
+  "code": "C77.4",
+  "term": "Secondary and unspecified malignant neoplasm: Inguinal and lower limb lymph nodes"
+ },
+ {
+  "code": "C77.5",
+  "term": "Secondary and unspecified malignant neoplasm: Intrapelvic lymph nodes"
+ },
+ {
+  "code": "C77.8",
+  "term": "Secondary and unspecified malignant neoplasm: Lymph nodes of multiple regions"
+ },
+ {
+  "code": "C77.9",
+  "term": "Secondary and unspecified malignant neoplasm: Lymph node, unspecified"
+ },
+ {
+  "code": "C78.0",
+  "term": "Secondary malignant neoplasm of lung"
+ },
+ {
+  "code": "C78.1",
+  "term": "Secondary malignant neoplasm of mediastinum"
+ },
+ {
+  "code": "C78.2",
+  "term": "Secondary malignant neoplasm of pleura"
+ },
+ {
+  "code": "C78.3",
+  "term": "Secondary malignant neoplasm of other and unspecified respiratory organs"
+ },
+ {
+  "code": "C78.4",
+  "term": "Secondary malignant neoplasm of small intestine"
+ },
+ {
+  "code": "C78.5",
+  "term": "Secondary malignant neoplasm of large intestine and rectum"
+ },
+ {
+  "code": "C78.6",
+  "term": "Secondary malignant neoplasm of retroperitoneum and peritoneum"
+ },
+ {
+  "code": "C78.7",
+  "term": "Secondary malignant neoplasm of liver and intrahepatic bile duct"
+ },
+ {
+  "code": "C78.8",
+  "term": "Secondary malignant neoplasm of other and unspecified digestive organs"
+ },
+ {
+  "code": "C78.9",
+  "term": "Secondary malignant neoplasm of respiratory and digestive organs, NOS"
+ },
+ {
+  "code": "C79.0",
+  "term": "Secondary malignant neoplasm of kidney and renal pelvis"
+ },
+ {
+  "code": "C79.1",
+  "term": "Secondary malignant neoplasm of bladder and other and unspecified urinary organs"
+ },
+ {
+  "code": "C79.2",
+  "term": "Secondary malignant neoplasm of skin"
+ },
+ {
+  "code": "C79.3",
+  "term": "Secondary malignant neoplasm of brain and cerebral meninges"
+ },
+ {
+  "code": "C79.4",
+  "term": "Secondary malignant neoplasm of other and unspecified parts of nervous system"
+ },
+ {
+  "code": "C79.5",
+  "term": "Secondary malignant neoplasm of bone and bone marrow"
+ },
+ {
+  "code": "C79.6",
+  "term": "Secondary malignant neoplasm of ovary"
+ },
+ {
+  "code": "C79.7",
+  "term": "Secondary malignant neoplasm of adrenal gland"
+ },
+ {
+  "code": "C79.8",
+  "term": "Secondary malignant neoplasm of other specified sites"
+ },
+ {
+  "code": "C79.9",
+  "term": "Secondary malignant neoplasm, unspecified site"
+ },
+ {
+  "code": "C80.0",
+  "term": "Primary site unknown, so stated"
+ },
+ {
+  "code": "C80.9",
+  "term": "Unknown primary site"
+ }
+]
